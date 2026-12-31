@@ -1,1 +1,1 @@
-window.PRETEST_CONFIG = { url: 'https://wsxirycaooggpfnuuumf.supabase.co/rest/v1/', key: 'sb_publishable_IE2JzGrIVh2HY82T_KH0zQ_Tlr1uLR3' };
+window.PRETEST_CONFIG = { url: 'https://wsxirycaooggpfnuuumf.supabase.co', key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndzeGlyeWNhb29nZ3BmbnV1dW1mIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTg3MTA0NjAsImV4cCI6MjExNDI4NjQ2MH0.5lUu6zRgTUGukPkU2hUvH29J4RriP04GrMK-cSexmXI' };
